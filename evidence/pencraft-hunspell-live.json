@@ -1,4 +1,65 @@
 {
-  "ok": false,
-  "error": "no pack"
+  "ok": true,
+  "engine": "hunspell-asm (WAM)",
+  "pack": "/root/builds/rea-pg/staging/pencraft_mac/Pencraft.app/Contents/Resources/language-packs/it",
+  "lang": "it",
+  "results": [
+    {
+      "word": "teh",
+      "correct": false,
+      "suggest": [
+        "te",
+        "eh",
+        "tea",
+        "tee"
+      ]
+    },
+    {
+      "word": "recieve",
+      "correct": false,
+      "suggest": [
+        "recidive"
+      ]
+    },
+    {
+      "word": "seperate",
+      "correct": false,
+      "suggest": [
+        "saperete",
+        "sperate",
+        "separate",
+        "superate"
+      ]
+    },
+    {
+      "word": "occassion",
+      "correct": false,
+      "suggest": [
+        "occasiona",
+        "occasione",
+        "monocasio",
+        "cassio"
+      ]
+    },
+    {
+      "word": "correct",
+      "correct": false,
+      "suggest": [
+        "corretto",
+        "correre",
+        "correr",
+        "corre"
+      ]
+    },
+    {
+      "word": "teh",
+      "correct": false,
+      "suggest": [
+        "te",
+        "eh",
+        "tea",
+        "tee"
+      ]
+    }
+  ]
 }

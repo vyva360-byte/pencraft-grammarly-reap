@@ -1,0 +1,28 @@
+[ft] Harper (REAL english.ts) issues: 5
+[
+ {
+  "orig": "Ths",
+  "fix": "This",
+  "cat": "Spelling"
+ },
+ {
+  "orig": "paragrapth",
+  "fix": "paragraph",
+  "cat": "Spelling"
+ },
+ {
+  "orig": "erors",
+  "fix": "errors",
+  "cat": "Spelling"
+ },
+ {
+  "orig": "Their",
+  "fix": "They're",
+  "cat": "Grammar"
+ },
+ {
+  "orig": "recieve",
+  "fix": "receive",
+  "cat": "Spelling"
+ }
+]

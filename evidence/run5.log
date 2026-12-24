@@ -1,0 +1,43 @@
+v22.23.4
+===== REAP v5 START 2026-12-24T19:01:44Z =====
+
+added 12 packages in 1s
+[note] repo src: /root/builds/rea-pg/ftest4/pencraft-src
+  /root/builds/rea-pg/ftest4/pencraft-src/desktop/electron/engine/english.ts
+  /root/builds/rea-pg/ftest4/pencraft-src/desktop/electron/extension-bridge.ts
+[ft] bundled harper-test OK
+[ft] Harper (REAL english.ts) issues: 5
+[
+ {
+  "orig": "Ths",
+  "fix": "This",
+  "cat": "Spelling"
+ },
+ {
+  "orig": "paragrapth",
+  "fix": "paragraph",
+  "cat": "Spelling"
+ },
+ {
+  "orig": "erors",
+  "fix": "errors",
+  "cat": "Spelling"
+ },
+ {
+  "orig": "Their",
+  "fix": "They're",
+  "cat": "Grammar"
+ },
+ {
+  "orig": "recieve",
+  "fix": "receive",
+  "cat": "Spelling"
+ }
+]
+[ft] bundled bridge-entry OK
+[ft] REAL bridge on 127.0.0.1:47631
+[ft] /health {"ok":true,"app":"Pencraft","websocket":true,"version":1}
+[ft] check_result => {"type":"check_result","id":"req-1","issues":[{"start":0,"end":3,"original":"Ths","replacement":"This","category":"Spelling","note":"Did you mean to spell “Ths“ this way?"},{"start":14,"end":24,"original":"paragrapth","replacement":"paragraph","category":"Spelling","note":"Did you mean to spell “paragrapth“ this way?"},{"start":38,"end":43,"original":"erors","replacement":"errors","category":"Spelling","note":"Did you mean to spell “erors“ this way?"},{"start":75,"end":80,"original":"Their","replacement":"They're","category":"Grammar","note":"Did you mean “they're“?"},{"start":94,"end":101,"original":"recieve","replacement":"receive","category":"Spelling","note":"Did you mean to spell “recieve“ this way?"}],"languageName":"English (US)"}
+[note] Hunspell pack (abs): /root/builds/rea-pg/staging/pencraft_mac/Pencraft.app/Contents/Resources/language-packs/it
+[ft] hunspell: {"ok":true,"engine":"hunspell-asm (WAM)","pack":"/root/builds/rea-pg/staging/pencraft_mac/Pencraft.app/Contents/Resources/language-packs/it","lang":"it","results":[{"word":"teh","correct":false,"suggest":["te","eh","tea","tee"]},{"word":"recieve","correct":false,"suggest":["recidive"]},{"word":"seperate","correct":false,"suggest":["saperete","sperate","separate","superate"]},{"word":"occassion","correct":false,"suggest":["occasiona","occasione","monocasio","cassio"]},{"word":"correct","correct":false,"suggest":["corretto","correre","correr","corre"]},{"word":"teh","correct":false,"suggest":["te","eh","tea","tee"]}]}
+===== HARVEST =====

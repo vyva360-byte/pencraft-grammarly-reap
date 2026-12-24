@@ -1,0 +1,47 @@
+{
+  "generated": "2026-12-24T19:01:48.036Z",
+  "engine": "harper.js 3.2.0 (REAL english.ts)",
+  "sample": "Ths is a test paragrapth with several erors. I no longer go there anymore. Their going to the recieve store.",
+  "issues": [
+    {
+      "start": 0,
+      "end": 3,
+      "original": "Ths",
+      "replacement": "This",
+      "category": "Spelling",
+      "note": "Did you mean to spell “Ths“ this way?"
+    },
+    {
+      "start": 14,
+      "end": 24,
+      "original": "paragrapth",
+      "replacement": "paragraph",
+      "category": "Spelling",
+      "note": "Did you mean to spell “paragrapth“ this way?"
+    },
+    {
+      "start": 38,
+      "end": 43,
+      "original": "erors",
+      "replacement": "errors",
+      "category": "Spelling",
+      "note": "Did you mean to spell “erors“ this way?"
+    },
+    {
+      "start": 75,
+      "end": 80,
+      "original": "Their",
+      "replacement": "They're",
+      "category": "Grammar",
+      "note": "Did you mean “they're“?"
+    },
+    {
+      "start": 94,
+      "end": 101,
+      "original": "recieve",
+      "replacement": "receive",
+      "category": "Spelling",
+      "note": "Did you mean to spell “recieve“ this way?"
+    }
+  ]
+}
