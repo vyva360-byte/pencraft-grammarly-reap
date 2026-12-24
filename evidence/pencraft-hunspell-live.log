@@ -1,1 +1,1 @@
-[ft] hunspell: {"ok":false,"error":"Error: ENOENT: no such file or directory, scandir 'staging/pencraft_mac/Pencraft.app/Contents/Resources/language-packs'"}
+[ft] hunspell: {"ok":false,"error":"no pack"}
