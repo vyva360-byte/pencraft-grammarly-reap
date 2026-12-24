@@ -1,0 +1,138 @@
+v22.23.4
+===== REAP v3 START 2026-12-24T18:49:41Z =====
+=== A: Grammarly payload ===
+[note] Grammarly app dir: staging/grammarly_desktop/$LOCALAPPDATA/Grammarly
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.ComponentModel.EventBasedAsync.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Net.Primitives.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Security.Cryptography.Encoding.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.IdentityModel.Tokens.Jwt.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/Grammarly.Services.OAuth2.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/vcruntime140_cor3.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/Superhuman.WebUI.exe
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/Grammarly.CheetahClient.Protocol.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Resources.Writer.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/Grammarly.Services.GrammarlyBusiness.Abstractions.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/coreclr.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/Grammarly.Desktop.Attachment.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Drawing.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/Grammarly.Domain.Common.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/Microsoft.IdentityModel.Tokens.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/Grammarly.Branding.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Reflection.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Net.ServerSentEvents.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/Grammarly.Desktop.Attachment.Accessible2.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/mscordaccore_amd64_amd64_10.0.1426.52326.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Runtime.InteropServices.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Net.WebHeaderCollection.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Data.Common.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/Grammarly.Desktop.Core.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.ValueTuple.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Xml.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Drawing.Design.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/BouncyCastle.Cryptography.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Windows.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/PresentationFramework.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Xml.XmlSerializer.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.IO.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Net.WebProxy.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Diagnostics.StackTrace.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/clrgcexp.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Resources.ResourceManager.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Globalization.Calendars.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/TestableIO.System.IO.Abstractions.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.ComponentModel.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Windows.Forms.Design.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/Microsoft.IdentityModel.JsonWebTokens.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/Microsoft.Data.Sqlite.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Text.Encoding.Extensions.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/Grammarly.Common.Abstractions.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/Microsoft.Win32.Registry.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/e_sqlite3.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/Microsoft.Extensions.Options.ConfigurationExtensions.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Threading.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Private.Windows.GdiPlus.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Net.Http.Json.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/Grammarly.Domain.Models.Transforms.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Web.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Security.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Private.DataContractSerialization.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/PInvoke.AdvApi32.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/Grammarly.Accessibility.Diagnostics.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Runtime.InteropServices.RuntimeInformation.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Reflection.Primitives.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Web.HttpUtility.dll
+staging/grammarly_desktop/$LOCALAPPDATA/Grammarly/DesktopIntegrationsUpdate/System.Reflection.Emit.dll
+[note] Grammarly.Desktop.Main.dll pe_imports: 2953 bytes
+[note] Grammarly.Desktop.Core.dll pe_imports: 2934 bytes
+[note] Superhuman.WebUI.exe pe_imports: 6620 bytes
+[note] extracting strings (OAuth, endpoints, features)...
+[note] grammarly strings: 120391 unique (from 40 largest binaries)
+[note] grammarly endpoints: 60
+oauth/jwt strings: 236
+[note] grammarly feature strings: 40
+=== B: Pencraft payload + live bridge ===
+Files: 172
+Size:       556987157
+Compressed: 215968204
+[note] Pencraft app.asar: staging/pencraft_app/resources/app.asar (fallback: mac bundle from v2)
+staging/pencraft_asar_v3
+staging/pencraft_asar_v3/dist
+staging/pencraft_asar_v3/dist/preload.cjs
+staging/pencraft_asar_v3/dist/renderer
+staging/pencraft_asar_v3/dist/renderer/assist.html
+staging/pencraft_asar_v3/dist/renderer/dashboard.html
+staging/pencraft_asar_v3/dist/renderer/pill.html
+staging/pencraft_asar_v3/dist/renderer/underline.html
+staging/pencraft_asar_v3/dist/renderer/overlay.html
+staging/pencraft_asar_v3/dist/renderer/assets
+staging/pencraft_asar_v3/dist/renderer/card.html
+staging/pencraft_asar_v3/dist/main.mjs
+staging/pencraft_asar_v3/node_modules
+staging/pencraft_asar_v3/node_modules/harper.js
+staging/pencraft_asar_v3/node_modules/harper.js/dist
+staging/pencraft_asar_v3/node_modules/harper.js/LICENSE
+staging/pencraft_asar_v3/node_modules/harper.js/package.json
+staging/pencraft_asar_v3/node_modules/normalize-path
+staging/pencraft_asar_v3/node_modules/normalize-path/LICENSE
+staging/pencraft_asar_v3/node_modules/normalize-path/index.js
+staging/pencraft_asar_v3/node_modules/normalize-path/package.json
+staging/pencraft_asar_v3/node_modules/unixify
+staging/pencraft_asar_v3/node_modules/unixify/LICENSE
+staging/pencraft_asar_v3/node_modules/unixify/index.js
+staging/pencraft_asar_v3/node_modules/unixify/package.json
+staging/pencraft_asar_v3/node_modules/fflate
+staging/pencraft_asar_v3/node_modules/fflate/umd
+staging/pencraft_asar_v3/node_modules/fflate/LICENSE
+staging/pencraft_asar_v3/node_modules/fflate/lib
+staging/pencraft_asar_v3/node_modules/fflate/esm
+[note] pencraft asar REA: 40960 bytes
+[note] pencraft shipped endpoints: http://127.0.0.1 http://127.0.0.1: http://127.0.0.1:11434/v1 http://127.0.0.1:1234/v1 http://127.0.0.1:1337/v1 http://127.0.0.1:4891/v1 http://127.0.0.1:5000/v1 http://127.0.0.1:5001/v1 http://127.0.0.1:8000/v1 http://127.0.0.1:8080/v1 http://localhost:9876/ https://aistudio.google.com/apikey https://api.anthropic.com/v1 https://api.cerebras.ai/v1 https://api.deepseek.com/v1 https://api.example.com/v1 https://api.github.com/copilot_internal/v2/token https://api.github.com/repos/ https://api.github.com/user https://api.githubcopilot.com https://api.groq.com/openai/v1 https://api.mistral.ai/v1 https://api.openai.com/auth https://api.openai.com/v1 https://api.together.ai/settings/api-keys https://api.together.xyz/v1 https://api.x.ai/v1 https://auth.openai.com/oauth/authorize https://auth.openai.com/oauth/token https://chatgpt.com/backend-api/codex https://claude.com/cai/oauth/authorize https://cloud.cerebras.ai https://console.anthropic.com/settings/keys https://console.groq.com/keys https://console.mistral.ai/api-keys https://console.x.ai https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Regular_expressions/Lookbehind_assertion https://en.wikipedia.org/wiki/Hamming_distance https://en.wikipedia.org/wiki/Latin_script_in_Unicode https://en.wikipedia.org/wiki/Levenshtein_distance 
+[note] sidecar PE imports: 5885 bytes
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+[note] Pencraft exe: staging/pencraft_app/Pencraft.exe
+[FAIL] Pencraft bridge did not come up in Wine (app may need more time/deps)
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+wine: Call from 00006FFFFF483F07 to unimplemented function uiautomationcore.dll.UiaGetPatternProvider, aborting
+=== C: Hunspell WAM live ===
+[note] Hunspell pack dir: staging/pencraft_mac/Pencraft.app/Contents/Resources/language-packs
+[ft] hunspell: {"ok":false,"error":"Error: ENOENT: no such file or directory, scandir 'staging/pencraft_mac/Pencraft.app/Contents/Resources/language-packs'"}
+=== D: harvest ===
