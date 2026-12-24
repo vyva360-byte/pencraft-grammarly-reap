@@ -1,0 +1,5 @@
+.gh_token
+evidence/
+node_modules/
+*.log
+
