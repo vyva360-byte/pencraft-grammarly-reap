@@ -1,0 +1,51 @@
+{
+  "manifest_version": 3,
+  "name": "Pencraft \u2014 writing assistant",
+  "version": "2.1.0",
+  "description": "Live underlines, one-click fixes and tone for Gmail, Google Docs, Notion and web text boxes, plus snippet expansion in text fields. Uses Pencraft on your PC; no cloud calls.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "pencraft@pencraft.local",
+      "strict_min_version": "121.0"
+    }
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*"
+  ],
+  "background": {
+    "scripts": [
+      "background.js"
+    ]
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "http://*/*",
+        "https://*/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "all_frames": true,
+      "match_about_blank": true,
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Pencraft",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

@@ -1,0 +1,14 @@
+staging/pencraft_desktop
+staging/pencraft_desktop/uninstallerIcon.ico
+staging/pencraft_desktop/$R0
+staging/pencraft_desktop/$R0/Uninstall Pencraft.exe
+staging/pencraft_desktop/$PLUGINSDIR
+staging/pencraft_desktop/$PLUGINSDIR/StdUtils.dll
+staging/pencraft_desktop/$PLUGINSDIR/modern-wizard.bmp
+staging/pencraft_desktop/$PLUGINSDIR/app-64.7z
+staging/pencraft_desktop/$PLUGINSDIR/nsExec.dll
+staging/pencraft_desktop/$PLUGINSDIR/nsis7z.dll
+staging/pencraft_desktop/$PLUGINSDIR/System.dll
+staging/pencraft_desktop/$PLUGINSDIR/UAC.dll
+staging/pencraft_desktop/$PLUGINSDIR/WinShell.dll
+staging/pencraft_desktop/$PLUGINSDIR/nsDialogs.dll

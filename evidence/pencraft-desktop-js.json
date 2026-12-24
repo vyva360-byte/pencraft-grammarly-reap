@@ -1,0 +1,25 @@
+{"rea_progress":{"phase":"analyze_javascript_application","completed":0,"total":1,"message":"Inventorying and parsing application artifacts","sequence":1}}
+{"rea_progress":{"phase":"read_javascript_artifacts","completed":0,"total":1,"message":"Reading inventoried JavaScript application sources","sequence":2}}
+{"rea_progress":{"phase":"parse_javascript_sources","completed":0,"total":1,"message":"Processing 311 selected application files","sequence":3}}
+{"rea_progress":{"phase":"parse_javascript_source","completed":0,"total":1,"message":"Parsing and projecting dist/main.mjs (1/311)","stream":"javascript_sources","sequence":4}}
+{"rea_progress":{"phase":"javascript_worker_semantic","completed":0,"total":1,"message":"JavaScript worker semantic: dist/main.mjs","stream":"javascript_sources","sequence":5}}
+{"rea_progress":{"phase":"javascript_worker_projection","completed":0,"total":1,"message":"JavaScript worker projection: dist/main.mjs","stream":"javascript_sources","sequence":6}}
+{"rea_progress":{"phase":"javascript_worker_transfer","completed":0,"total":1,"message":"JavaScript worker transfer: dist/main.mjs","stream":"javascript_sources","sequence":7}}
+{"rea_progress":{"phase":"parse_javascript_source","completed":0,"total":1,"message":"Parsing and projecting dist/preload.cjs (2/311)","stream":"javascript_sources","sequence":8}}
+{"rea_progress":{"phase":"javascript_worker_parse","completed":0,"total":1,"message":"JavaScript worker parse: dist/renderer/assets/base-n_iCqhr4.js","stream":"javascript_sources","sequence":9}}
+{"rea_progress":{"phase":"javascript_worker_semantic","completed":0,"total":1,"message":"JavaScript worker semantic: dist/renderer/assets/base-n_iCqhr4.js","stream":"javascript_sources","sequence":10}}
+{"rea_progress":{"phase":"javascript_worker_projection","completed":0,"total":1,"message":"JavaScript worker projection: dist/renderer/assets/base-n_iCqhr4.js","stream":"javascript_sources","sequence":11}}
+{"rea_progress":{"phase":"javascript_worker_transfer","completed":0,"total":1,"message":"JavaScript worker transfer: dist/renderer/assets/base-n_iCqhr4.js","stream":"javascript_sources","sequence":12}}
+{"rea_progress":{"phase":"parse_javascript_source","completed":0,"total":1,"message":"Parsing and projecting dist/renderer/assets/book-open-B-mfh_2x.js (5/311)","stream":"javascript_sources","sequence":13}}
+{"rea_progress":{"phase":"javascript_worker_semantic","completed":0,"total":1,"message":"JavaScript worker semantic: dist/renderer/assets/dashboard-DFl3z8b5.js","stream":"javascript_sources","sequence":14}}
+{"rea_progress":{"phase":"javascript_worker_projection","completed":0,"total":1,"message":"JavaScript worker projection: dist/renderer/assets/dashboard-DFl3z8b5.js","stream":"javascript_sources","sequence":15}}
+{"rea_progress":{"phase":"javascript_worker_transfer","completed":0,"total":1,"message":"JavaScript worker transfer: dist/renderer/assets/dashboard-DFl3z8b5.js","stream":"javascript_sources","sequence":16}}
+{"rea_progress":{"phase":"parse_javascript_source","completed":0,"total":1,"message":"Parsing and projecting dist/renderer/assets/loader-circle-DuyvNEN1.js (10/311)","stream":"javascript_sources","sequence":17}}
+{"rea_progress":{"phase":"parse_javascript_source","completed":0,"total":1,"message":"Parsing and projecting dist/renderer/assets/pen-mark-BFY6qnnt.js (12/311)","stream":"javascript_sources","sequence":18}}
+{"rea_progress":{"phase":"javascript_worker_projection","completed":0,"total":1,"message":"JavaScript worker projection: node_modules/diff/dist/diff.js","stream":"javascript_sources","sequence":19}}
+{"rea_progress":{"phase":"javascript_worker_transfer","completed":0,"total":1,"message":"JavaScript worker transfer: node_modules/diff/dist/diff.js","stream":"javascript_sources","sequence":20}}
+{"rea_progress":{"phase":"javascript_worker_transfer","completed":0,"total":1,"message":"JavaScript worker transfer: node_modules/diff/dist/diff.min.js","stream":"javascript_sources","sequence":21}}
+{"rea_progress":{"phase":"javascript_worker_projection","completed":0,"total":1,"message":"JavaScript worker projection: node_modules/diff/libcjs/diff/base.js","stream":"javascript_sources","sequence":22}}
+{"rea_progress":{"phase":"javascript_worker_transfer","completed":0,"total":1,"message":"JavaScript worker transfer: node_modules/diff/libcjs/diff/word.js","stream":"javascript_sources","sequence":23}}
+{"rea_progress":{"phase":"javascript_worker_transfer","completed":0,"total":1,"message":"JavaScript worker transfer: node_modules/diff/libcjs/patch/parse.js","stream":"javascript_sources","sequence":24}}
+{"rea_progress":{"phase":"javascript_worker_transfer","completed":0,"total":1,"message":"JavaScript worker transfer: node_modules/diff/libesm/diff/json.js","stream":"javascript_sources","sequence":25}}

@@ -1,0 +1,25 @@
+{"rea_progress":{"phase":"analyze_javascript_application","completed":0,"total":1,"message":"Inventorying and parsing application artifacts","sequence":1}}
+{"rea_progress":{"phase":"read_javascript_artifacts","completed":0,"total":1,"message":"Reading inventoried JavaScript application sources","sequence":2}}
+{"rea_progress":{"phase":"parse_javascript_sources","completed":0,"total":1,"message":"Processing 510 selected application files","sequence":3}}
+{"rea_progress":{"phase":"process_javascript_artifact_metadata","completed":0,"total":1,"message":"Processing metadata for manifest.json (1/510)","stream":"javascript_sources","sequence":4}}
+{"rea_progress":{"phase":"javascript_worker_projection","completed":0,"total":1,"message":"JavaScript worker projection: src/js/10601.libs.chunk.js","stream":"javascript_sources","sequence":5}}
+{"rea_progress":{"phase":"javascript_worker_static","completed":0,"total":1,"message":"JavaScript worker static: src/js/10911.vendors.chunk.js","stream":"javascript_sources","sequence":6}}
+{"rea_progress":{"phase":"javascript_worker_semantic","completed":0,"total":1,"message":"JavaScript worker semantic: src/js/10911.vendors.chunk.js","stream":"javascript_sources","sequence":7}}
+{"rea_progress":{"phase":"javascript_worker_projection","completed":0,"total":1,"message":"JavaScript worker projection: src/js/10911.vendors.chunk.js","stream":"javascript_sources","sequence":8}}
+{"rea_progress":{"phase":"javascript_worker_transfer","completed":0,"total":1,"message":"JavaScript worker transfer: src/js/10911.vendors.chunk.js","stream":"javascript_sources","sequence":9}}
+{"rea_progress":{"phase":"parse_javascript_source","completed":0,"total":1,"message":"Parsing and projecting src/js/11598.libs.chunk.js (6/510)","stream":"javascript_sources","sequence":10}}
+{"rea_progress":{"phase":"javascript_worker_transfer","completed":0,"total":1,"message":"JavaScript worker transfer: src/js/11598.libs.chunk.js","stream":"javascript_sources","sequence":11}}
+{"rea_progress":{"phase":"javascript_worker_transfer","completed":0,"total":1,"message":"JavaScript worker transfer: src/js/11969.libs.chunk.js","stream":"javascript_sources","sequence":12}}
+{"rea_progress":{"phase":"javascript_worker_semantic","completed":0,"total":1,"message":"JavaScript worker semantic: src/js/12066.libs.chunk.js","stream":"javascript_sources","sequence":13}}
+{"rea_progress":{"phase":"javascript_worker_transfer","completed":0,"total":1,"message":"JavaScript worker transfer: src/js/12066.libs.chunk.js","stream":"javascript_sources","sequence":14}}
+{"rea_progress":{"phase":"javascript_worker_static","completed":0,"total":1,"message":"JavaScript worker static: src/js/12879.vendors.chunk.js","stream":"javascript_sources","sequence":15}}
+{"rea_progress":{"phase":"javascript_worker_projection","completed":0,"total":1,"message":"JavaScript worker projection: src/js/12879.vendors.chunk.js","stream":"javascript_sources","sequence":16}}
+{"rea_progress":{"phase":"javascript_worker_static","completed":0,"total":1,"message":"JavaScript worker static: src/js/13309.vendors.chunk.js","stream":"javascript_sources","sequence":17}}
+{"rea_progress":{"phase":"javascript_worker_static","completed":0,"total":1,"message":"JavaScript worker static: src/js/13776.libs.chunk.js","stream":"javascript_sources","sequence":18}}
+{"rea_progress":{"phase":"parse_javascript_source","completed":0,"total":1,"message":"Parsing and projecting src/js/14731.vendors.chunk.js (12/510)","stream":"javascript_sources","sequence":19}}
+{"rea_progress":{"phase":"javascript_worker_static","completed":0,"total":1,"message":"JavaScript worker static: src/js/14731.vendors.chunk.js","stream":"javascript_sources","sequence":20}}
+{"rea_progress":{"phase":"javascript_worker_semantic","completed":0,"total":1,"message":"JavaScript worker semantic: src/js/14731.vendors.chunk.js","stream":"javascript_sources","sequence":21}}
+{"rea_progress":{"phase":"javascript_worker_projection","completed":0,"total":1,"message":"JavaScript worker projection: src/js/14731.vendors.chunk.js","stream":"javascript_sources","sequence":22}}
+{"rea_progress":{"phase":"javascript_worker_transfer","completed":0,"total":1,"message":"JavaScript worker transfer: src/js/14731.vendors.chunk.js","stream":"javascript_sources","sequence":23}}
+{"rea_progress":{"phase":"parse_javascript_source","completed":0,"total":1,"message":"Parsing and projecting src/js/14999.libs.chunk.js (13/510)","stream":"javascript_sources","sequence":24}}
+{"rea_progress":{"phase":"javascript_worker_transfer","completed":0,"total":1,"message":"JavaScript worker transfer: src/js/14999.libs.chunk.js","stream":"javascript_sources","sequence":25}}

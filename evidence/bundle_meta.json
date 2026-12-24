@@ -1,0 +1,8 @@
+code: COMMAND_NOT_FOUND
+message: 'export-evidence-bundle' is not a command for 'rea'. Did you mean 'inspect-evidence-bundle'?
+cta:
+  description: "Suggested commands:"
+  commands[2]:
+    - command: rea inspect-evidence-bundle --output-path /root/builds/rea-pg/output/evidence/bundle.jsonl --overwrite
+    - command: rea --help
+      description: see all available commands
