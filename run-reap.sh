@@ -360,10 +360,13 @@ echo "===== HARVEST + PUSH ====="
 cd "$REPO_DIR" 2>/dev/null || cd /root/builds/rea-pg
 mkdir -p evidence
 cp -a "$ROOT/output/evidence/." evidence/ 2>/dev/null || note "copy evidence"
-cp -a "$ROOT/output/reports/." evidence/reports 2>/dev/null; mkdir -p evidence/reports; cp -a "$ROOT/output/reports/." evidence/reports/ 2>/dev/null || true
+mkdir -p evidence/reports
+cp -a "$ROOT/output/reports/." evidence/reports/ 2>/dev/null || true
 cp -a "$ROOT/run.log" evidence/run.log 2>/dev/null || true
 # keep the evidence payload lean (cap any single file at ~1.5 MB)
 find evidence -type f -size +1500k -print 2>/dev/null | while read -r f; do head -c 1500000 "$f" > "$f.tmp" && mv "$f.tmp" "$f"; done
+# .gitignore lists evidence/, so force-add it
+git add -f evidence 2>/dev/null
 git add -A 2>/dev/null
 git -c user.email=rip@habiff.si -c user.name=Ripper commit -m "REAP v2 evidence: Pencraft vs Grammarly full REA + functional test + comparison $(date -u +%Y%m%d)" >/dev/null 2>&1
 # push token: prefer env (control plane may inject), else embedded
